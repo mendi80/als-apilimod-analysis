@@ -1,0 +1,8 @@
+# Install a CUDA-enabled PyTorch build for your GPU before installing this file.
+torch>=2.0
+transformers==5.26.0
+accelerate==1.16.0
+huggingface-hub==2.6.0
+fastapi==0.165.2
+uvicorn==0.55.0
+pydantic==2.14.4
